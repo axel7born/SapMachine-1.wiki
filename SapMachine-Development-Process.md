@@ -7,10 +7,12 @@ The branches jdk/jdk and jdk/jdk10 are mirrors of the mercurial repositories. We
 ## sapmachine and sapmachine10
 We build and deliver the  branches sapmachine and sapmachine10. We merge the OpenJDK mirror branches into these branches on a regular basis. We make changes to these branches to add features and bug fixes that won't make it into OpenJDK, as quick as we need them. 
 ### Merging of mirror branches
-For new build tags (e.g jdk-10+42) in the mirror branches, our CI crates Pull Request to merge the corresponding branch to that tag. The Pull Request automatically triggers test builds on our CI system. In order to actually merge the PR a contributor of the SapMachine repository has to review the build and test results and have look at the changes for plausibility.Additionally, possible merge conflicts have to be resolved. After merging the PR, the CI system creates a corresponding sapmachine tag (e.g. sapmachine-10+42-0) and starts the builds for the new tags.
+For new build tags (e.g jdk-10+42) in the mirror branches, our CI creates Pull Request to merge the corresponding branch to that tag. The Pull Request automatically triggers test builds on our CI system. In order to actually merge the PR a contributor of the SapMachine repository has to review the build and test results and have look at the changes for plausibility. Additionally, possible merge conflicts have to be resolved. After merging the PR, the CI system creates a corresponding sapmachine tag (e.g. sapmachine-10+42-0) and starts the builds for the new tags.
 If we urgently need changes from a jdk branch, before there is a new build tag, we can create manually a PR. A test run of the PR will automatically start in this case. 
 
-Changes to sapmachine and sapmachine10 should be done, opening a PR.    
+Changes to sapmachine and sapmachine10 should be done, opening a PR.
+
+For each new tag on the sapmachine branches, we build and test binaries and publish them as new release in the GitHub repository.     
 
 
 
