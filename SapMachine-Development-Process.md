@@ -34,10 +34,11 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
     git checkout -b my-feature-branch
 ```
 
-* Make your changes and commit:
+* Make your changes - In case you have a patch file you can apply it:
 ```
-    git commit -a
+     git apply --verbose --whitespace=fix --reject my-changes.changeset
 ```
+* Check your changed files using `git status`. You might need to stage untracked files using `git add`. Commit your changes with `git commit -a`.
 
 * push your branch to github
 ```
@@ -45,7 +46,7 @@ For each new tag on the sapmachine branches, we build and test binaries and publ
 ```
 Visit the repository with your browser. Using the web UI, create a new PR to merge your branch into sapmachine or sapmachine10.
 Once the PR is created an automatic test build is started. The PR can be merged if one reviewer approved the change and the test build finished successfully. 
-  
+
 
 
 
